@@ -23,6 +23,8 @@ The CNN model consists of:
 - 2 Dense layers (128, 64 neurons)
 - Output layer with sigmoid activation
 
+<img width="679" height="482" alt="Model Architecture" src="https://github.com/user-attachments/assets/2117b0f3-4a82-4738-8ec8-378fdd5334b6" />
+
 ### Data Augmentation
 
 The training data is augmented with:
